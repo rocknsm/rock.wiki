@@ -1,0 +1,1 @@
+Documentation graphics provided by [Michelle Pineda](http://www.michellekatepineda.com/) (@michellekpineda).
