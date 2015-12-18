@@ -7,6 +7,7 @@ We will do our best to keep this up to date with current priorities of work.
 * A suite of built-in hunt dashboards and visualizations for Kibana.
 * Topbeat rolled in with Elasticsearch for performance monitoring.
 * A unified web interface
+* Critical Stack Intel Framework integration
 
 
 Documentation:
