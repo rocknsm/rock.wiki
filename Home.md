@@ -8,6 +8,7 @@ ROCK is a collections platform, in the spirit of Network Security Monitoring, de
 1. A messaging layer (kafka and logstash) that provides flexibility in scaling the platform to meet operational needs, as well as providing some degree of data reliability in transit.
 1. Reliable data storage and indexing (Elasticsearch) to support rapid retrieval and analysis of the data.
 
+[[img/single_architecture.png]]
 
 ### Features
 
