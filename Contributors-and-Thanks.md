@@ -1,1 +1,1 @@
-Documentation graphics provided by [Michelle Pineda](http://www.michellekatepineda.com/) (@michellekpineda).
+Documentation graphics creaed by [Michelle Pineda](http://www.michellekatepineda.com/) (@michellekpineda).
