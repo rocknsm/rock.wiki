@@ -12,3 +12,10 @@ ROCK is a collections platform, in the spirit of Network Security Monitoring, de
 
 ### Features
 
+*  **Packet Ring Buffer** via [PF_RING](http://www.ntop.org/products/packet-capture/pf_ring/).
+*  **Full Packet Capture** via [Google Stenographer](https://github.com/google/stenographer).
+*  **Protocol Analysis and Metadata** via [Bro](http://bro.org).
+*  **Signature Based Alerting** via [Snort](http://snort.org).  _Not yet implemented_
+*  **Message Queuing and Distribution** via [Apache Kafka](http://kafka.apache.org/).
+*  **Message Transport** via [Logstash](https://www.elastic.co/products/logstash).
+*  **Data Storage, Indexing, and Search** via [Elasticsearch](https://www.elastic.co/).
