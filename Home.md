@@ -9,5 +9,5 @@ ROCK is a collections platform, in the spirit of Network Security Monitoring, de
 1. Reliable data storage and indexing (Elasticsearch) to support rapid retrieval and analysis of the data.
 
 
-### Architecture
+### Features
 
