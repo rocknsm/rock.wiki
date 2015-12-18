@@ -15,4 +15,11 @@
 
 ### Kafka
 
+### Logstash
 
+### Elasticsearch
+
+### Kibana
+
+### Nginx
+*  _Placeholder_
