@@ -2,6 +2,8 @@
 
 **Define Local Networks In Bro**
 
+**Adjust Bro File Extraction**
+
 **Define Snort HOME_NET Networks**
 
 **Add OinkCode to `/etc/snort/pulledpork.conf`**
